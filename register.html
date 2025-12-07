@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <form class="form">
+        <h2>Register</h2>
+
+        <!-- Username -->
+        <div class="input-box">
+            <input type="text" id="regUser" required>
+            <label>Username</label>
+        </div>
+
+        <!-- Password -->
+        <div class="input-box">
+            <input type="password" id="regPass" required>
+            <label>Password</label>
+        </div>
+
+        <!-- Confirm Password -->
+        <div class="input-box">
+            <input type="password" id="regConfirm" required>
+            <label>Confirm Password</label>
+        </div>
+
+        <!-- Email -->
+        <div class="input-box">
+            <input type="email" id="regEmail" required>
+            <label>Email</label>
+        </div>
+
+        <!-- OTP -->
+        <div class="input-box">
+            <input type="text" id="regOtp" required>
+            <label>Enter OTP</label>
+        </div>
+
+        <button type="button" onclick="registerUser()">Register</button>
+
+        <div class="bottom-links">
+            <a href="index.html">Already have an account?</a>
+        </div>
+
+        <p class="msg" id="regMsg"></p>
+    </form>
+
+</div>
+
+<script>
+function registerUser() {
+    let user = document.getElementById("regUser").value;
+    let pass = document.getElementById("regPass").value;
+    let confirm = document.getElementById("regConfirm").value;
+    let email = document.getElementById("regEmail").value;
+    let otp = document.getElementById("regOtp").value;
+    let msg = document.getElementById("regMsg");
+
+    if (user.length < 3) {
+        msg.innerText = "Username must be at least 3 characters";
+        return;
+    }
+
+    if (pass.length < 4) {
+        msg.innerText = "Password must be at least 4 characters";
+        return;
+    }
+
+    if (pass !== confirm) {
+        msg.innerText = "Passwords do not match";
+        return;
+    }
+
+    if (!email.includes("@")) {
+        msg.innerText = "Enter a valid email";
+        return;
+    }
+
+    if (otp.length < 4) {
+        msg.innerText = "Enter a valid OTP";
+        return;
+    }
+
+    msg.style.color = "green";
+    msg.innerText = "Registered Successfully!";
+}
+</script>
+
+</body>
+</html>

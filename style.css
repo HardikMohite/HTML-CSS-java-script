@@ -1,0 +1,131 @@
+/* Import clean professional font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+}
+
+/* Glassmorphic Container */
+.container {
+    width: 360px;
+    padding: 30px 25px;
+    background: rgba(255, 255, 255, 0.12);
+    border-radius: 18px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+}
+
+/* Professional header styling */
+h2 {
+    text-align: center;
+    color: #fff;
+    font-size: 26px;
+    font-weight: 600;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+}
+
+/* Input Boxes */
+.input-box {
+    position: relative;
+    margin-bottom: 22px;
+}
+
+.input-box input {
+    width: 100%;
+    padding: 12px 12px;
+    font-size: 15px;
+    border: none;
+    border-radius: 10px;
+    outline: none;
+    background: rgba(255, 255, 255, 0.18);
+    color: #fff;
+    backdrop-filter: blur(5px);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    transition: 0.3s ease;
+}
+
+.input-box input:focus {
+    border-color: #6a85ff;
+    box-shadow: 0 0 8px rgba(106, 133, 255, 0.7);
+}
+
+/* Floating Label */
+.input-box label {
+    position: absolute;
+    top: 12px;
+    left: 14px;
+    font-size: 14px;
+    color: #ddd;
+    pointer-events: none;
+    transition: 0.3s ease;
+}
+
+.input-box input:focus + label,
+.input-box input:valid + label {
+    top: -10px;
+    left: 8px;
+    background: rgba(0, 0, 0, 0.3);
+    padding: 0 6px;
+    font-size: 12px;
+    border-radius: 6px;
+    color: #9bb2ff;
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(135deg, #6a85ff, #4f5bd5);
+    color: white;
+    font-weight: 500;
+    font-size: 16px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(106, 133, 255, 0.5);
+}
+
+/* Page footer links */
+.bottom-links {
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.bottom-links a {
+    font-size: 14px;
+    color: #9bb2ff;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.bottom-links a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+/* Messages */
+.msg {
+    margin-top: 12px;
+    font-size: 14px;
+    color: #ff6b6b;
+    text-align: center;
+}
